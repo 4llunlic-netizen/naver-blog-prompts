@@ -44,6 +44,7 @@
 
 ## 원고 파일 (`drafts/`)
 
+- 편별 제목·예약 일시·파일 바로가기 목차: [drafts/README.md](drafts/README.md)
 - 한 편에 4개 파일: `title.txt`, `body.txt`, `tags.txt`, `schedule.txt`.
 - 그대로 복사해 붙이면 되도록 잡텍스트 없이 값만 넣었습니다. `title.txt`·`tags.txt`·`schedule.txt`는 1줄, `body.txt`는 본문 전체입니다.
 - 본문의 `[이미지 1 삽입 위치]` ~ `[이미지 4 삽입 위치]` 자리에 `images/NN/2.png` ~ `5.png`를 넣고, 대표 썸네일은 `images/NN/1.png`입니다.
